@@ -1,0 +1,113 @@
+========================================================
+  FAKE JOB POSTING DETECTION SYSTEM — SAMPLE TEST INPUTS
+========================================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ✅ TEST CASE 1 — LEGITIMATE JOB POSTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Job Title         : Senior Software Engineer
+  Employment Type   : Full-time
+  Required Education: Bachelor's Degree
+  Experience Level  : Mid-Senior level
+  Industry          : Information Technology
+
+  Company Profile:
+    We are a 500-employee SaaS company headquartered in Bangalore,
+    India, founded in 2015. We build cloud-based ERP solutions for
+    mid-sized manufacturing companies across Southeast Asia. We are
+    backed by Sequoia Capital and have a strong engineering culture.
+
+  Job Description:
+    We are hiring a Senior Software Engineer to join our backend
+    platform team. You will design and build scalable microservices
+    using Python and FastAPI, contribute to system architecture
+    decisions, mentor junior engineers, and participate in code
+    reviews. You will work closely with product managers and
+    frontend teams to deliver high-quality features. We follow
+    agile methodologies with two-week sprints.
+
+  Requirements:
+    - 4+ years of professional software engineering experience
+    - Strong proficiency in Python (FastAPI, Django, or Flask)
+    - Experience with PostgreSQL and Redis
+    - Familiarity with Docker and Kubernetes
+    - Understanding of REST API design principles
+    - Bachelor's degree in Computer Science or related field
+    - Good communication and teamwork skills
+
+  Benefits:
+    - Annual salary: ₹18–26 LPA based on experience
+    - Performance bonus up to 15%
+    - Health insurance for self and family
+    - Provident Fund (PF) contributions
+    - 20 days paid leave + 10 national holidays
+    - Learning budget of ₹25,000/year
+    - Hybrid work model (3 days in office)
+
+  Expected Result : ✅ LEGITIMATE
+  Why             : Clear company profile, detailed description,
+                    specific requirements, realistic pay, proper benefits
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ⚠️  TEST CASE 2 — FAKE / FRAUDULENT JOB POSTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Job Title         : Work From Home Data Entry — Earn ₹50,000/Week GUARANTEED!!!
+  Employment Type   : Part-time
+  Required Education: Unspecified
+  Experience Level  : Not Applicable
+  Industry          : (leave blank)
+
+  Company Profile:
+    (leave blank — do not fill this field)
+
+  Job Description:
+    AMAZING OPPORTUNITY!!! Earn ₹50,000 every week from the comfort
+    of your home!!! NO experience needed!!! NO qualifications needed!!!
+    Just follow our simple 3-step system and start earning TODAY!!!
+    Thousands of people already making money with us!!! This is NOT
+    a scam!!! Act NOW — only LIMITED SPOTS available!!! We will
+    send you a cheque, just deposit it and wire back the difference!!!
+    Register now by sharing your bank account details and Aadhaar number!!!
+
+  Requirements:
+    Must be 18 years or older. Must have a mobile phone. Must have a
+    bank account to receive payments. NO EXPERIENCE NEEDED WHATSOEVER!!!
+    Anyone can do this — students, housewives, retired persons welcome!!!
+
+  Benefits:
+    UNLIMITED INCOME POTENTIAL!!! Be your own boss!!! Work any time
+    you want!!! Get paid daily in cash to your PayPal or Bitcoin wallet!!!
+    Purchase our starter kit for just ₹999 to get started — money back
+    guarantee!!!
+
+  Expected Result : ⚠️ FAKE
+  Why             : No company profile, blank industry, all-caps spam
+                    language, unrealistic income, asks for bank account
+                    and Aadhaar upfront, requires upfront payment (starter
+                    kit), excessive exclamation marks, vague description
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  QUICK REFERENCE — RED FLAGS vs POSITIVE SIGNALS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  RED FLAGS (Fake Indicators)            POSITIVE SIGNALS (Legit Indicators)
+  ─────────────────────────────          ──────────────────────────────────────
+  No company profile                     Company profile with real details
+  Blank industry field                   Specific industry mentioned
+  "No experience needed"                 Clear experience requirements
+  Guaranteed / unlimited income          Realistic salary range
+  Asks for bank/Aadhaar/SSN upfront      No request for personal info
+  Requires upfront fee / starter kit     No payment required to apply
+  Wire transfer / Bitcoin payment        Standard payroll/bank transfer
+  Excessive !!! and CAPS                 Professional language and tone
+  Vague or very short description        Detailed role and responsibilities
+  No requirements listed                 Specific skills and qualifications
+  Too-good-to-be-true pay rates          Market-rate compensation
+
+========================================================
+  END OF SAMPLE TEST INPUTS
+========================================================
